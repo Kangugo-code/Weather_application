@@ -31,9 +31,9 @@ Installation and Setup
 5. Restart your terminal or development environment.
 6. Run the application:
 
-   `python main.py`
+   `python weather.py`
 
-*Replace `main.py` with your actual Python filename if different.*
+*Replace `weather.py` with your actual Python filename if different.*
 
 API Key Security
 The application uses an environment variable to protect API credentials. No personal API key is included in the repository. Each user must obtain and configure their own API key.
